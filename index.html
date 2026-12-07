@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoMed Arquitectura | Diseño, Construcción & Interiorismo en Querétaro</title>
+  <meta name="description" content="MoMed Arquitectura | Diseño & Construcción. Espacios con intención, materia y luz en Querétaro, México." />
+  
+  <!-- Google Fonts: Editorial Serif + Modern Geometric Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Iconos Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVEGACIÓN ================= -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#inicio" class="brand" aria-label="MoMed Arquitectura Inicio">
+        <!-- Emblema Geométrico inspirado en el isotipo de MoMed -->
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.6"/>
+          <polygon points="32,7 54,46 10,46" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M18 44V25L32 37L46 25V44" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="12" y1="36" x2="52" y2="36" stroke="currentColor" stroke-width="1.2" opacity="0.7"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">MoMed</span>
+          <span class="brand-sub">ARQUITECTURA</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#nosotros" class="nav-link">Estudio</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#proyectos" class="nav-link">Portafolio</a></li>
+          <li><a href="#cotizacion" class="nav-link">Cotizador</a></li>
+          <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img 
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85" 
+        alt="Arquitectura contemporánea e interiorismo de lujo" 
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span>QUERÉTARO, MÉXICO</span>
+        <span class="dot">•</span>
+        <span>ARQUITECTURA • CONSTRUCCIÓN • INTERIORISMO</span>
+      </div>
+      
+      <h1 class="hero-title reveal">
+        Espacios con <em>intención</em>,<br />
+        materia y luz.
+      </h1>
+      
+      <p class="hero-description reveal">
+        En <strong>MoMed Arquitectura | Diseño & Construcción</strong> materializamos proyectos residenciales y comerciales de alto valor estético, fusionando rigor estructural con atmósferas cálidas y atemporales.
+      </p>
+      
+      <div class="hero-actions reveal">
+        <a href="#cotizacion" class="btn btn-gold">
+          Cotizar mi proyecto
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <a href="#proyectos" class="btn btn-outline-light">
+          Explorar portafolio
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>DESCUBRIR</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE LA EMPRESA ================= -->
+  <section class="about section-padding" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="about-img-main">
+          <img 
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" 
+            alt="Diseño interior con madera natural y piedra" 
+          />
+        </div>
+        <div class="about-img-floating">
+          <img 
+            src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" 
+            alt="Planos arquitectónicos y muestrario de materiales" 
+          />
+        </div>
+        <div class="about-gold-card">
+          <span class="gold-card-title">Tríada MoMed</span>
+          <p>Intención espacial, honestidad material e iluminación arquitectónica.</p>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-tag">SOBRE EL ESTUDIO</span>
+        <h2 class="section-title">Diseñamos experiencias habitables que perduran en el tiempo.</h2>
+        <p class="about-text">
+          Con sede en <strong>Querétaro, México</strong>, MoMed Arquitectura nace con la convicción de que cada obra debe responder tanto a la funcionalidad técnica como a la emoción sensorial de quienes la habitan.
+        </p>
+        <p class="about-text">
+          Acompañamos cada etapa de tu inversión: desde la conceptualización arquitectónica y la selección curada de acabados (maderas naturales, piedras, texturas minerales y herrería), hasta la ejecución de obra, remodelación integral y diseño de mobiliario interior.
+        </p>
+
+        <div class="pillars-grid">
+          <div class="pillar-item">
+            <span class="pillar-num">01</span>
+            <div>
+              <h4>Intención</h4>
+              <p>Cada trazo responde al entorno, orientación solar y estilo de vida.</p>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">02</span>
+            <div>
+              <h4>Materia</h4>
+              <p>Paletas táctiles nobles que envejecen con carácter y distinción.</p>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">03</span>
+            <div>
+              <h4>Luz</h4>
+              <p>Control de luz natural y diseño lumínico escénico en cada ambiente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICIOS ================= -->
+  <section class="services section-padding bg-dark" id="servicios">
+    <div class="container">
+      <div class="section-header centered reveal">
+        <span class="section-tag text-gold">ESPECIALIDADES</span>
+        <h2 class="section-title text-white">Soluciones integrales de diseño y obra</h2>
+        <p class="section-subtitle text-cream">
+          Integramos ingeniería, arquitectura e interiorismo bajo una misma dirección ejecutiva para garantizar calidad, tiempos y presupuesto.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Servicio 1 -->
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-index">01</span>
+            <i data-lucide="compass" class="service-icon"></i>
+          </div>
+          <h3>Diseño Arquitectónico</h3>
+          <p>
+            Anteproyectos, planos ejecutivos, modelado 3D fotorrealista y gestión técnica para residencias de autor, desarrollos y espacios comerciales.
+          </p>
+          <ul class="service-list">
+            <li>Proyecto ejecutivo completo</li>
+            <li>Visualización arquitectónica y recorridos</li>
+            <li>Optimización bioclimática y espacial</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 2 -->
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-index">02</span>
+            <i data-lucide="hard-hat" class="service-icon"></i>
+          </div>
+          <h3>Construcción & Obra</h3>
+          <p>
+            Ejecución llave en mano con supervisión rigurosa en sitio, control de calidad estructural, instalaciones especiales y entrega puntual.
+          </p>
+          <ul class="service-list">
+            <li>Obra nueva residencial y comercial</li>
+            <li>Administración y supervisión de obra</li>
+            <li>Control presupuestal transparente</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 3 -->
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-index">03</span>
+            <i data-lucide="lamp-ceiling" class="service-icon"></i>
+          </div>
+          <h3>Interiorismo & Mobiliario</h3>
+          <p>
+            Curaduría de materiales, paleta cromática, diseño de iluminación, carpintería a medida y ambientación integral de alto nivel.
+          </p>
+          <ul class="service-list">
+            <li>Diseño de cocinas, vestidores y muros</li>
+            <li>Selección de recubrimientos y texturas</li>
+            <li>Iluminación arquitectónica y decorativa</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 4 -->
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-index">04</span>
+            <i data-lucide="refresh-cw" class="service-icon"></i>
+          </div>
+          <h3>Remodelaciones Integrales</h3>
+          <p>
+            Transformación y plusvalía de inmuebles existentes mediante redistribución inteligente, actualización estructural y renovación estética.
+          </p>
+          <ul class="service-list">
+            <li>Ampliaciones y fachadas contemporáneas</li>
+            <li>Renovación de interiores y terrazas</li>
+            <li>Adecuación de locales y oficinas</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERÍA / PORTAFOLIO ================= -->
+  <section class="gallery section-padding" id="proyectos">
+    <div class="container">
+      <div class="gallery-header reveal">
+        <div>
+          <span class="section-tag">PORTAFOLIO CURADO</span>
+          <h2 class="section-title">Obras, interiores y materialidad</h2>
+        </div>
+        
+        <div class="gallery-filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+          <button class="filter-btn" data-filter="interiorismo">Interiorismo</button>
+          <button class="filter-btn" data-filter="remodelacion">Remodelación</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item reveal" data-category="arquitectura">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="Residencia Contemporánea Querétaro" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Arquitectura & Construcción</span>
+            <h4>Residencia Juriquilla</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="interiorismo">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Sala de estar con madera y tonos crema" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Interiorismo</span>
+            <h4>Estancia Cálida en Nogal</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="remodelacion">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Cocina integral remodelada con mármol y madera" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Remodelación</span>
+            <h4>Cocina de Autor & Piedra Natural</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="interiorismo">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Comedor minimalista con iluminación cálida" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Interiorismo</span>
+            <h4>Comedor & Luz Indirecta</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="arquitectura">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Fachada residencial de líneas limpias" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Arquitectura</span>
+            <h4>Casa El Campanario</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="remodelacion">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Espacio comercial y estudio remodelado" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Remodelación & Acabados</span>
+            <h4>Showroom & Texturas Minerales</h4>
+            <button class="lightbox-trigger" aria-label="Ampliar imagen"><i data-lucide="maximize-2"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">
+      <i data-lucide="x"></i>
+    </button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img" />
+      <div class="lightbox-caption">
+        <span id="lightbox-cat"></span>
+        <h4 id="lightbox-title"></h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= COTIZACIÓN INTERACTIVA ================= -->
+  <section class="quote section-padding bg-beige" id="cotizacion">
+    <div class="container quote-grid">
+      <div class="quote-info reveal">
+        <span class="section-tag">PRESUPUESTO ESTIMADO</span>
+        <h2 class="section-title">Cotiza tu proyecto arquitectónico o de interiorismo</h2>
+        <p>
+          Configura las características principales de tu espacio para obtener un estimado preliminar y enviar tu solicitud directamente a nuestro equipo en Querétaro vía WhatsApp o correo.
+        </p>
+
+        <div class="estimator-box">
+          <div class="estimator-header">
+            <span>Estimación Preliminar Orientativa</span>
+            <i data-lucide="calculator"></i>
+          </div>
+          <div class="estimator-value" id="estimate-display">$180,000 – $260,000 MXN</div>
+          <p class="estimator-note">
+            *Cálculo referencial sujeto a visita técnica, alcances de proyecto ejecutivo y selección final de acabados.
+          </p>
+        </div>
+
+        <div class="quote-benefits">
+          <div class="benefit-item">
+            <i data-lucide="check-circle-2"></i>
+            <span>Asesoría personalizada en Querétaro y zona metropolitana</span>
+          </div>
+          <div class="benefit-item">
+            <i data-lucide="check-circle-2"></i>
+            <span>Propuesta de materiales y alcances a la medida</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="quote-form reveal" id="quote-form">
+        <h3>Detalles de tu proyecto</h3>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-name">Nombre completo *</label>
+            <input type="text" id="q-name" required placeholder="Ej. Arq. Carlos Mendoza" />
+          </div>
+          <div class="form-group">
+            <label for="q-phone">Teléfono / WhatsApp *</label>
+            <input type="tel" id="q-phone" required placeholder="Ej. 442 123 4567" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-service">Tipo de servicio *</label>
+            <select id="q-service" required>
+              <option value="diseno" data-rate="1800">Diseño Arquitectónico</option>
+              <option value="interiorismo" data-rate="3200">Interiorismo & Mobiliario</option>
+              <option value="remodelacion" data-rate="6500">Remodelación Integral</option>
+              <option value="construccion" data-rate="14500">Construcción Llave en Mano</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="q-finish">Nivel de acabados</label>
+            <select id="q-finish">
+              <option value="1">Estándar Residencial</option>
+              <option value="1.25" selected>Premium (Maderas y Piedras)</option>
+              <option value="1.55">De Autor / Lujo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="range-header">
+            <label for="q-area">Superficie aproximada (m²)</label>
+            <span class="range-val"><strong id="area-value">80</strong> m²</span>
+          </div>
+          <input type="range" id="q-area" min="20" max="600" step="10" value="80" />
+        </div>
+
+        <div class="form-group">
+          <label for="q-location">Ubicación / Zona del proyecto</label>
+          <input type="text" id="q-location" placeholder="Ej. Juriquilla, Zibatá, El Campanario, Centro Qro..." />
+        </div>
+
+        <div class="form-group">
+          <label for="q-notes">Cuéntanos sobre tu visión</label>
+          <textarea id="q-notes" rows="3" placeholder="Describe brevemente los espacios que deseas intervenir o construir..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full">
+          Enviar cotización por WhatsApp
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= CONTÁCTANOS Y REDES SOCIALES ================= -->
+  <section class="contact section-padding" id="contacto">
+    <div class="container contact-grid">
+      <div class="contact-details reveal">
+        <span class="section-tag">CONTÁCTANOS</span>
+        <h2 class="section-title">Iniciemos la conversación sobre tu próximo espacio</h2>
+        <p class="contact-lead">
+          Agenda una reunión presencial en Querétaro o una videollamada de diagnóstico para revisar tus ideas, planos o terreno.
+        </p>
+
+        <div class="contact-cards">
+          <a href="https://wa.me/5214423440411?text=Hola%20MoMed%20Arquitectura,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20un%20proyecto." target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon"><i data-lucide="message-circle"></i></div>
+            <div>
+              <span class="c-label">WhatsApp Directo</span>
+              <strong>+52 1 442 344 0411</strong>
+            </div>
+          </a>
+
+          <a href="https://instagram.com/momed_arquitectura" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon"><i data-lucide="instagram"></i></div>
+            <div>
+              <span class="c-label">Instagram Oficial</span>
+              <strong>@momed_arquitectura</strong>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+            <div>
+              <span class="c-label">Ubicación</span>
+              <strong>Querétaro, México</strong>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="clock"></i></div>
+            <div>
+              <span class="c-label">Horario de Atención</span>
+              <strong>Lun – Vie: 9:00 AM – 6:30 PM</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-bar">
+          <span>Síguenos en redes:</span>
+          <div class="social-links">
+            <a href="https://instagram.com/momed_arquitectura" target="_blank" rel="noopener" aria-label="Instagram MoMed Arquitectura">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="https://wa.me/5214423440411" target="_blank" rel="noopener" aria-label="WhatsApp MoMed Arquitectura">
+              <i data-lucide="phone"></i>
+            </a>
+            <a href="#proyectos" aria-label="Portafolio MoMed">
+              <i data-lucide="layers"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper reveal">
+        <form class="contact-form" id="contact-form">
+          <h3>Envíanos un mensaje</h3>
+          <div class="form-group">
+            <label for="c-name">Nombre *</label>
+            <input type="text" id="c-name" required placeholder="Tu nombre" />
+          </div>
+          <div class="form-group">
+            <label for="c-email">Correo electrónico *</label>
+            <input type="email" id="c-email" required placeholder="nombre@correo.com" />
+          </div>
+          <div class="form-group">
+            <label for="c-subject">Asunto</label>
+            <input type="text" id="c-subject" placeholder="Consulta general, cita o colaboración" />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Mensaje *</label>
+            <textarea id="c-message" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark btn-full">
+            Enviar mensaje
+            <i data-lucide="arrow-right"></i>
+          </button>
+          <p class="form-feedback" id="contact-feedback" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand brand-light">
+          <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="32,7 54,46 10,46" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M18 44V25L32 37L46 25V44" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">MoMed</span>
+            <span class="brand-sub">ARQUITECTURA</span>
+          </div>
+        </a>
+        <p class="footer-motto">
+          Arquitectura • Construcción • Interiorismo.<br />
+          <em>“Espacios con intención, materia y luz.”</em>
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Sobre Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proyectos">Portafolio</a></li>
+          <li><a href="#cotizacion">Cotización</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Diseño Arquitectónico</a></li>
+          <li><a href="#servicios">Construcción Llave en Mano</a></li>
+          <li><a href="#servicios">Interiorismo & Mobiliario</a></li>
+          <li><a href="#servicios">Remodelaciones Integrales</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <ul>
+          <li>Querétaro, México</li>
+          <li><a href="https://wa.me/5214423440411" target="_blank" rel="noopener">+52 1 442 344 0411</a></li>
+          <li><a href="https://instagram.com/momed_arquitectura" target="_blank" rel="noopener">@momed_arquitectura</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> MoMed Arquitectura | Diseño & Construcción. Todos los derechos reservados.</p>
+      <p>Querétaro, Qro., México</p>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a 
+    href="https://wa.me/5214423440411?text=Hola%20MoMed%20Arquitectura,%20vengo%20de%20su%20sitio%20web%20y%20quiero%20cotizar%20un%20proyecto." 
+    class="whatsapp-float" 
+    target="_blank" 
+    rel="noopener" 
+    aria-label="Chatear por WhatsApp con MoMed Arquitectura"
+  >
+    <i data-lucide="message-circle"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
